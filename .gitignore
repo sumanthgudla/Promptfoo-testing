@@ -1,0 +1,18 @@
+# Environment files
+.env
+
+# Promptfoo output
+results.json
+promptfoo-report*.html
+output/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
